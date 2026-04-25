@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://aliyoga.eu
+Sitemap: https://aliyoga.eu/sitemap.xml
